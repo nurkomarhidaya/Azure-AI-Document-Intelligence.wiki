@@ -13,6 +13,8 @@ Dalam modul ini, kami mempertimbangkan skenario ini: Anda bekerja untuk perusaha
 Dalam modul ini, Anda akan belajar tentang arsitektur Azure AI Document Intelligence dan cara merancang solusi yang dapat menyerap data dari formulir ke dalam penyimpanan data.
 
 
+# Test Kemampuan
+
 ![image](https://github.com/user-attachments/assets/938f9f22-7f0b-45ca-adda-255885906aa2)
 
 # Ringkasan
